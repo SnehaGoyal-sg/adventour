@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Django/Web specifics
+*.sqlite3
+media/ # If you store user-uploaded media here and don't want it tracked
+static_collected/ # If you collect static files here
+
+# Node.js (if applicable)
+node_modules/
+npm-debug.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
